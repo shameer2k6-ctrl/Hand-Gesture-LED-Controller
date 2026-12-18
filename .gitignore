@@ -1,0 +1,34 @@
+# Compiled C++ binaries & object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+cpp_engine/build/
+
+# Python artifacts & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Large MediaPipe model binary (download via README instructions)
+*.task
+
+# Backup & temporary files
+*_backup.*
+*.bak
+*.tmp
+*.log
+
+# IDE & Editor files
+.vscode/
+.idea/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
